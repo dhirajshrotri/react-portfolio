@@ -121,6 +121,7 @@ const App: React.FC = () => {
                   href="https://github.com/dhirajshrotri"
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="text-red-500"
                 >
                   GitHub
                 </a>{" "}
@@ -129,6 +130,7 @@ const App: React.FC = () => {
                   href="https://www.linkedin.com/in/dhirajshrotri"
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="text-red-500"
                 >
                   LinkedIn
                 </a>
@@ -139,6 +141,7 @@ const App: React.FC = () => {
                 .
               </p>
             </article>
+            <a className="text-red-500 mr-auto ml-auto mt-10 text-2xl outline-red rounded p-3" href="https://lettergrid.thisdotdev.com" target="_blank">Play LetterGrid!</a>
           </Section>
 
           <Section id="experience" title="Experience">
